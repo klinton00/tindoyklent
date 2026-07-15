@@ -1,0 +1,54 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.head {
+    text-align: center;
+    color: aliceblue;
+    background-color: blue;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+}
+nav {
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    background-color: dimgrey;
+}
+.profilepic {
+    width: 100px;
+}
+.profile{    
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sidetext {
+    width: 250px;
+    height: auto;
+}
+.bowld{
+    font-weight: bold;
+}
+.thep{
+    font-weight: bold;
+
+}
+.hobbies-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 800px;
+}
+
+.hobby-column {
+    flex: 1;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
